@@ -1,32 +1,32 @@
-# livraria-online
 Estrutura de arquivos
 livraria-online/
 ├── index.html
 ├── style.css
 └── livros/
-     └── O_Relogio_do_Tempo.pdf
+     └── Dracula.pdf
 
 index.html
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Minha Livraria Online</title>
+    <title>Leitura do Livro: Drácula</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>Bem-vindo à Minha Livraria</h1>
+        <h1>Drácula</h1>
     </header>
 
     <main>
-        <div class="livro">
-            <h2>O Relógio do Tempo</h2>
-            <a href="livros/O_Relogio_do_Tempo.pdf" target="_blank">📖 Ler PDF</a>
-            <a href="livros/O_Relogio_do_Tempo.pdf" download>⬇️ Baixar PDF</a>
+        <div class="leitor-pdf">
+            <!-- Visualizador de PDF -->
+            <iframe src="livros/Dracula.pdf" width="100%" height="600px"></iframe>
         </div>
 
-        <!-- Adicione mais livros aqui -->
+        <div class="acoes">
+            <a href="livros/Dracula.pdf" download>⬇️ Baixar Livro</a>
+        </div>
     </main>
 
     <footer>
@@ -55,23 +55,23 @@ main {
     padding: 2em;
 }
 
-.livro {
-    background-color: white;
+.leitor-pdf {
     border: 1px solid #ccc;
     border-radius: 8px;
-    padding: 1em;
+    overflow: hidden;
     margin-bottom: 1em;
 }
 
-.livro h2 {
-    margin-top: 0;
+.acoes {
+    text-align: center;
 }
 
-.livro a {
+.acoes a {
     display: inline-block;
-    margin-top: 0.5em;
-    margin-right: 1em;
+    padding: 0.5em 1em;
     text-decoration: none;
-    color: #4a90e2;
+    color: white;
+    background-color: #4a90e2;
+    border-radius: 5px;
     font-weight: bold;
 }
